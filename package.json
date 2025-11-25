@@ -1,0 +1,20 @@
+{
+  "name": "wdk-express-vercel-repro",
+  "version": "1.0.0",
+  "description": "Minimum reproduction for Express + WDK + Vercel integration issue",
+  "type": "module",
+  "scripts": {
+    "dev": "nitro dev",
+    "build": "nitro build",
+    "start": "node .output/server/index.mjs",
+    "test:vercel": "node scripts/test-vercel-handler.mjs"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nitro": "3.0.1-alpha.1",
+    "workflow": "4.0.1-beta.18"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
